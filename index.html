@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pixxel Runner</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ====================== Menu ====================== -->
+<div id="menu">
+  <h1>Pixxel Runner</h1>
+  <button id="startBtn">JOGAR</button>
+  <button id="howToBtn">COMO JOGAR</button>
+  <div id="instructions" style="display:none;">
+    <p>Use <strong>Espaço</strong> para pular.</p>
+    <p>Use <strong>Shift</strong> para se agachar.</p>
+    <p>Evite espinhos e aviões!</p>
+  </div>
+</div>
+
+<!-- ====================== Jogo ====================== -->
+<div id="game" style="display:none;">
+  <div id="background">
+    <div class="cloud cloud1"></div>
+    <div class="cloud cloud2"></div>
+    <div class="cloud cloud3"></div>
+    <div class="mountain mountain1"></div>
+    <div class="mountain mountain2"></div>
+    <div class="mountain mountain3"></div>
+  </div>
+  <div id="ground"></div>
+  <div id="player"></div>
+  <div id="score">Score: 0</div>
+  <div id="gameOver">
+    <span>GAME OVER</span>
+    <button id="restartBtn">JOGAR NOVAMENTE</button>
+  </div>
+</div>
+
+<!-- ====================== Sons ====================== -->
+<audio id="jumpSound" src="jump.wav"></audio>
+<audio id="hitSound" src="hit.wav"></audio>
+<audio id="scoreSound" src="score.wav"></audio>
+
+<script src="game.js"></script>
+</body>
+</html>
